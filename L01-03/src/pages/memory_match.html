@@ -1,24 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>Memory Match</title>
-    </head>
+
+<head>
+    <title>Memory Match</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="../css/memory_match.css">
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const burger = document.querySelector(".navbar-burger");
+            const menu = document.querySelector(".navbar-menu");
+
+            burger.addEventListener("click", function () {
+                burger.classList.toggle("is-active");
+                menu.classList.toggle("is-active");
+            });
+        });
+    </script>
+
+</head>
+
 <body>
+    <nav class="navbar is-light" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+            <a class="navbar-item" href="memory_match.html">
+                <strong>Memory Match</strong>
+            </a>
+
+            <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </a>
+        </div>
+
+        <div class="navbar-menu">
+            <div class="navbar-start">
+                <a class="navbar-item" href="memory_match.html">
+                    Play Game
+                </a>
+                <a class="navbar-item" href="high_scores.html">
+                    High Scores
+                </a>
+            </div>
+        </div>
+    </nav>
+
     <h1>Memory Match</h1>
     <p>Flip two cards at a time. If they match, they stay revealed. Match all pairs to win.</p>
+
+    <div id="game-container">
+        <div id="status-panel">
+            <p><strong>Moves:</strong> <span id="moves">0</span></p>
+            <p><strong>Matches:</strong> <span id="matches">0</span> / <span id="total-pairs">8</span></p>
+            <p><strong>Time:</strong> <span id="time">0</span> s</p>
+
+            <button id="btn-new-game">New Game</button>
+            <button id="btn-reset">Reset (Same Board)</button>
+        </div>
+
+        <div id="board">
+            <div class="card">
+                <div class="card-face">🎨</div>
+            </div>
+            <div class="card flipped">
+                <div class="card-face">🎭</div>
+            </div>
+            <div class="card">
+                <div class="card-face">🎪</div>
+            </div>
+            <div class="card matched">
+                <div class="card-face">🎬</div>
+            </div>
+            <div class="card">
+                <div class="card-face">🎯</div>
+            </div>
+            <div class="card flipped">
+                <div class="card-face">🎲</div>
+            </div>
+            <div class="card wrong">
+                <div class="card-face">🎸</div>
+            </div>
+            <div class="card">
+                <div class="card-face">🎹</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="message"> </div>
 </body>
-
-<div id="status-panel">
-  <p><strong>Moves:</strong> <span id="moves">0</span></p>
-  <p><strong>Matches:</strong> <span id="matches">0</span> / <span id="total-pairs">8</span></p>
-  <p><strong>Time:</strong> <span id="time">0</span> s</p>
-</div>
-
-<button id="btn-new-game">New Game</button>
-<button id="btn-reset">Reset (Same Board)</button>
-
-<div id="board"> </div>
-
-<div id="message"> </div>
 
 </html>

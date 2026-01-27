@@ -1,10 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <title>High Scores</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="../css/memory_match.css">
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const burger = document.querySelector(".navbar-burger");
+            const menu = document.querySelector(".navbar-menu");
+
+            burger.addEventListener("click", function () {
+                burger.classList.toggle("is-active");
+                menu.classList.toggle("is-active");
+            });
+        });
+    </script>
+
 </head>
+
 <body>
+
+    <nav class="navbar is-light" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+            <a class="navbar-item" href="memory_match.html">
+                <strong>Memory Match</strong>
+            </a>
+
+            <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </a>
+        </div>
+
+        <div class="navbar-menu">
+            <div class="navbar-start">
+                <a class="navbar-item" href="memory_match.html">
+                    Play Game
+                </a>
+                <a class="navbar-item" href="high_scores.html">
+                    High Scores
+                </a>
+            </div>
+        </div>
+    </nav>
+
     <h1>High Scores</h1>
+
+
 
     <table id="scores-table" border="1">
         <thead>
@@ -18,36 +63,77 @@
         </thead>
         <tbody id="scores-body">
             <tr>
-                <td>1</td><td>Ava</td><td>22</td><td>58</td><td>2026-01-10</td>
+                <td>1</td>
+                <td>Ava</td>
+                <td>22</td>
+                <td>58</td>
+                <td>2026-01-10</td>
             </tr>
             <tr>
-                <td>2</td><td>Noah</td><td>24</td><td>63</td><td>2026-01-09</td>
+                <td>2</td>
+                <td>Noah</td>
+                <td>24</td>
+                <td>63</td>
+                <td>2026-01-09</td>
             </tr>
             <tr>
-                <td>3</td><td>Mia</td><td>26</td><td>71</td><td>2026-01-08</td>
+                <td>3</td>
+                <td>Mia</td>
+                <td>26</td>
+                <td>71</td>
+                <td>2026-01-08</td>
             </tr>
             <tr>
-                <td>4</td><td>Liam</td><td>27</td><td>75</td><td>2026-01-07</td>
+                <td>4</td>
+                <td>Liam</td>
+                <td>27</td>
+                <td>75</td>
+                <td>2026-01-07</td>
             </tr>
             <tr>
-                <td>5</td><td>Zoe</td><td>29</td><td>82</td><td>2026-01-06</td>
+                <td>5</td>
+                <td>Zoe</td>
+                <td>29</td>
+                <td>82</td>
+                <td>2026-01-06</td>
             </tr>
             <tr>
-                <td>6</td><td>Ethan</td><td>30</td><td>88</td><td>2026-01-06</td>
+                <td>6</td>
+                <td>Ethan</td>
+                <td>30</td>
+                <td>88</td>
+                <td>2026-01-06</td>
             </tr>
             <tr>
-                <td>7</td><td>Ivy</td><td>31</td><td>90</td><td>2026-01-05</td>
+                <td>7</td>
+                <td>Ivy</td>
+                <td>31</td>
+                <td>90</td>
+                <td>2026-01-05</td>
             </tr>
             <tr>
-                <td>8</td><td>Sam</td><td>33</td><td>95</td><td>2026-01-05</td>
+                <td>8</td>
+                <td>Sam</td>
+                <td>33</td>
+                <td>95</td>
+                <td>2026-01-05</td>
             </tr>
             <tr>
-                <td>9</td><td>Kai</td><td>34</td><td>101</td><td>2026-01-04</td>
+                <td>9</td>
+                <td>Kai</td>
+                <td>34</td>
+                <td>101</td>
+                <td>2026-01-04</td>
             </tr>
             <tr>
-                <td>10</td><td>Emma</td><td>35</td><td>104</td><td>2026-01-03</td>
+                <td>10</td>
+                <td>Emma</td>
+                <td>35</td>
+                <td>104</td>
+                <td>2026-01-03</td>
             </tr>
         </tbody>
     </table>
 </body>
+
 </html>

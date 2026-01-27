@@ -1,1 +1,75 @@
 /* CSS for Memory Match and High Scores pages */
+
+#game-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 20px auto;
+    align-items: start;
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    max-width: 600px;
+}
+
+#status-panel {
+    text-align: left;
+    font-size: 18px;
+    padding: 20px;
+}
+
+.card {
+    width: 100px;
+    height: 140px;
+    border-radius: 8px;
+
+    background-color: #4d83da;
+    color: transparent;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+}
+
+.card-face {
+    font-size: 48px;
+    font-weight: bold;
+    user-select: none;
+}
+
+.flipped {
+    background-color: #f5f5f5;
+    color: #363636;
+}
+
+.card.matched {
+    background-color: #35bc64;
+    color: white;
+    cursor: default;
+}
+
+.wrong {
+    background-color: #b82f2f;
+    color: white;
+}
+
+body nav {
+    background-color: #1c1c1c !important;
+}
+
+nav a {
+    color: white !important;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #4d83da;
+}
