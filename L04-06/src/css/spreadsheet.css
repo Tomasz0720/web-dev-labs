@@ -1,0 +1,171 @@
+/* src/css/spreadsheet.css */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #222;
+}
+
+.page-header {
+    background: #11172a;
+    color: #fff;
+    padding: 20px;
+    text-align: Left;
+}
+
+#page-content {
+    padding: 0 50px;
+}
+
+#summary-container {
+    background: #fff;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+}
+
+#selection-summary h2 {
+    margin-top: 0;
+}
+
+#instructions {
+    margin-top: 20px;
+    background: #f9fafb;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+}
+
+#instructions h3 {
+    margin-top: 0;
+}
+
+#instructions li {
+    margin-left: 40px;
+}
+
+#table-container {
+    background: #fff;
+    padding: 16px;
+    margin: 20px;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+}
+
+#table-container h2 {
+    margin: 0 0 12px 0;
+}
+
+#chart-container {
+    background: #fff;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+}
+
+#chart-container h2 {
+    margin-top: 0;
+}
+
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    margin-top: 5px;
+}
+
+.card {
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 10px;
+    min-height: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.label {
+    font-size: 0.8rem;
+    color: #6c757d;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.value {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #212529;
+}
+
+#gradebook-container {
+    overflow-x: auto;
+    padding: 0;
+}
+
+#gradebook-table {
+    width: 100%;
+    margin: 0;
+    border-collapse: collapse;
+    min-width: 0;
+    table-layout: fixed;
+}
+
+#gradebook-table th,
+#gradebook-table td {
+    border: 1px solid #ced4da;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+#gradebook-table th {
+    font-weight: 700;
+}
+
+#gradebook-table th.col-header,
+#gradebook-table th.corner-header {
+    background-color: #d0d0d0;
+}
+
+#gradebook-table th.row-header {
+    background-color: #f1f3f5;
+    text-align: left;
+    white-space: nowrap;
+}
+
+#gradebook-table td.grade-cell {
+    background-color: #fff;
+    min-width: 80px;
+}
+
+#gradebook-table td.grade-cell .grade-input {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    min-width: 0;
+    display: block;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    font: inherit;
+    line-height: 1.2;
+}
+
+#gradebook-table td.grade-cell.selected {
+    background-color: #e0e0ff;
+}
+
+#gradebook-table th.selected-header {
+    outline: 2px solid #adb5bd;
+    outline-offset: -2px;
+}
+
+#gradebook-table td.grade-cell:focus {
+    outline: 2px solid #495057;
+    outline-offset: -2px;
+}

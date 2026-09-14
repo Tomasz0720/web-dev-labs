@@ -1,0 +1,35 @@
+:root {
+    --vp-button-brand-bg: #13b38e;
+    --vp-button-brand-border: #13b38e;
+    --vp-button-brand-text: #ffffff;
+    --vp-button-brand-hover-bg: #0fa684;
+    --vp-button-brand-hover-border: #0fa684;
+    --vp-button-brand-hover-text: #ffffff;
+    --vp-button-brand-active-bg: #0d9677;
+    --vp-button-brand-active-border: #0d9677;
+    --vp-button-brand-active-text: #ffffff;
+
+    --vp-button-alt-bg: #ebebef;
+    --vp-button-alt-border: #ebebef;
+    --vp-button-alt-text: #3c3f44;
+    --vp-button-alt-hover-bg: #ee9bdd;
+    --vp-button-alt-hover-border: #ee9bdd;
+    --vp-button-alt-active-bg: #e57ccf;
+    --vp-button-alt-active-border: #e57ccf;
+
+    --vp-home-hero-name-color: transparent;
+    --vp-home-hero-name-background: linear-gradient(85deg,
+            #31b28f 0%,
+            #31b28f 25%,
+            #dd3cbc 60%,
+            #dd3cbc 100%);
+
+    --vp-c-brand-1: #13b38e;
+    --vp-c-brand-2: #13b38e;
+}
+
+.VPImage.image-src {
+    filter:
+        drop-shadow(-20px 0 40px rgba(49, 234, 184, 0.8)) drop-shadow(20px 0 40px rgba(255, 36, 211, 0.8));
+    overflow: visible !important;
+}

@@ -1,30 +1,166 @@
 /* CSS for Memory Match and High Scores pages */
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+h1 {
+    text-align: left;
+    margin: 20px 20px;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+#scores-table {
+    margin: 20px;
+    border-collapse: collapse;
+    width: calc(100% - 40px);   
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    border: none;
+}
+
+#scores-table th {
+    padding: 16px 24px;
+    text-align: left;
+    font-weight: bold;
+    border-bottom: 1px solid #e0e0e0;
+    background-color: #ffffff;
+}
+
+#scores-table td {
+    padding: 16px 24px;
+    border-top: 1px solid #eeeeee;
+    border-left: none;
+    border-right: none;
+    color: #444;
+}
+
+@media screen and (max-width: 768px) {
+    h1 {
+        margin: 20px 10px;
+        font-size: 28px;
+    }
+
+    #scores-table {
+        margin: 10px;
+        font-size: 14px;
+    }
+
+    #scores-table th,
+    #scores-table td {
+        padding: 8px 12px;
+    }
+}
+
+#message {
+    text-align: center;
+    margin: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #35bc64;
+    min-height: 30px;
+}
+
 #game-container {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
-    max-width: 1000px;
-    margin: 20px auto;
+    grid-template-columns: 300px 1fr;
+    gap: 20px;
     align-items: start;
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0;
+}
+
+#title {
+    text-align: left;
+    margin: 0;
+    padding: 20px;
+    max-width: 1000px;
+}
+
+#title h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin: 0;
+}
+
+#title p {
+    font-size: 18px;
+    margin: 0;
+}
+
+#status-panel {
+    border-radius: 8px;
+    background-color: #f3f3f3;
+    padding: 20px;
+    text-align: left;
+    font-size: 18px;
+}
+
+#status-panel hr {
+    background-color: #dedede;
+    height: 2px;
+    border: none;
+    margin: 15px 0;
+}
+
+#status-panel h1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+#button-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#status-panel #btn-new-game {
+    background-color: #48c78e;
+    color: white;
+    border-radius: 10px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+#status-panel #btn-new-game:hover {
+    background-color: #43ba85;
+}
+
+#status-panel #btn-reset {
+    background-color: #4d83da;
+    color: white;
+    border-radius: 10px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+#status-panel #btn-reset:hover {
+    background-color: #4678c9;
 }
 
 #board {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 10px;
-    max-width: 600px;
-}
-
-#status-panel {
-    text-align: left;
-    font-size: 18px;
+    max-width: fit-content;
+    background-color: #f3f3f3;
+    border-radius: 10px;
     padding: 20px;
 }
 
 .card {
-    width: 100px;
-    height: 140px;
+    width: 130px;
+    height: 100px;
     border-radius: 8px;
 
     background-color: #4d83da;
@@ -59,17 +195,92 @@
     color: white;
 }
 
-body nav {
-    background-color: #1c1c1c !important;
+.navbar.navbar {
+    background-color: #1c1c1c;
 }
 
-nav a {
-    color: white !important;
+.navbar-item.navbar-item {
+    color: #ffffff;
     text-decoration: none;
     font-weight: 500;
     transition: color 0.3s ease;
+    background-color: transparent;
 }
 
-nav a:hover {
-    color: #4d83da;
+.navbar-menu a.navbar-item:hover {
+    color: #1c1c1c;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    background-color: white;
+}
+
+.navbar-brand.navbar-item {
+    color: #ffffff;
+}
+
+.navbar-brand .navbar-item:hover {
+    color: #54e3ff;
+}
+
+
+.navbar-burger {
+    color: #ffffff;
+}
+
+.navbar-burger:hover {
+    color: #54e3ff;
+}
+
+.navbar-menu {
+    background-color: #1c1c1c;
+}
+
+@media screen and (max-width: 768px) {
+    #title {
+        margin: 0 10px;
+    }
+
+    #title h1 {
+        font-size: 28px;
+    }
+
+    #title p {
+        font-size: 16px;
+    }
+
+    #game-container {
+        grid-template-columns: 1fr;
+        padding: 10px;
+        gap: 15px;
+        max-width: 100%;
+    }
+
+    #status-panel {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #board {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .card {
+        width: 100%;
+        height: 0;
+        padding-bottom: 77%;
+        position: relative;
+    }
+
+    .card-face {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 32px;
+    }
 }

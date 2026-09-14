@@ -21,7 +21,7 @@
 </head>
 
 <body>
-    <nav class="navbar is-light" role="navigation" aria-label="main navigation">
+    <nav class="navbar" role="navigation" aria-label="main navigation">
         <div class="navbar-brand">
             <a class="navbar-item" href="memory_match.html">
                 <strong>Memory Match</strong>
@@ -46,48 +46,31 @@
         </div>
     </nav>
 
-    <h1>Memory Match</h1>
-    <p>Flip two cards at a time. If they match, they stay revealed. Match all pairs to win.</p>
+    <div id="title">
+        <h1>Memory Match</h1>
+        <p>Flip two cards at a time. If they match, they stay revealed. Match all pairs to win.</p>
+    </div>
 
     <div id="game-container">
         <div id="status-panel">
+            <h1>Game Status</h1>
             <p><strong>Moves:</strong> <span id="moves">0</span></p>
             <p><strong>Matches:</strong> <span id="matches">0</span> / <span id="total-pairs">8</span></p>
             <p><strong>Time:</strong> <span id="time">0</span> s</p>
 
-            <button id="btn-new-game">New Game</button>
-            <button id="btn-reset">Reset (Same Board)</button>
-        </div>
+            <hr>
 
+            <div id="button-wrapper">
+                <button id="btn-new-game">New Game</button>
+                <button id="btn-reset">Reset (Same Board)</button>
+            </div>
+        </div>
         <div id="board">
-            <div class="card">
-                <div class="card-face">🎨</div>
-            </div>
-            <div class="card flipped">
-                <div class="card-face">🎭</div>
-            </div>
-            <div class="card">
-                <div class="card-face">🎪</div>
-            </div>
-            <div class="card matched">
-                <div class="card-face">🎬</div>
-            </div>
-            <div class="card">
-                <div class="card-face">🎯</div>
-            </div>
-            <div class="card flipped">
-                <div class="card-face">🎲</div>
-            </div>
-            <div class="card wrong">
-                <div class="card-face">🎸</div>
-            </div>
-            <div class="card">
-                <div class="card-face">🎹</div>
-            </div>
         </div>
     </div>
 
     <div id="message"> </div>
+    <script src="../js/memory_match.js"></script>
 </body>
 
 </html>

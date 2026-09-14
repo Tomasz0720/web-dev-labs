@@ -1,0 +1,86 @@
+<!-- src/pages/spreadsheet.html -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gradebook Explorer</title>
+
+  <!-- Lab CS -->
+  <link rel="stylesheet" href="../css/spreadsheet.css" />
+
+  <!-- jQuery (Lab 05) -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- D3 (Lab 06) -->
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+
+  <!-- Lab JS -->
+  <script src="../js/gradebook.js" defer></script>
+  <script src="../js/chart.js" defer></script>
+  <script src="../js/spreadsheet.js" defer></script>
+
+</head>
+
+<body>
+  <header class="page-header">
+    <h1>Gradebook Explorer</h1>
+    <p class="subtitle">
+      Explore a gradebook by selecting rows/columns, editing marks, and visualizing grade distributions.
+    </p>
+  </header>
+
+  <div id="page-content">
+    <div id=summary-container>
+      <div id="selection-summary">
+        <h2>Selection Summary</h2>
+        <div class="summary-cards">
+          <div class="card">
+            <span class="label">Selected</span>
+            <div id="val-selected" class="value">None: —</div>
+          </div>
+          <div class="card">
+            <span class="label">Count</span>
+            <div id="val-count" class="value">0</div>
+          </div>
+          <div class="card">
+            <span class="label">Mean</span>
+            <div id="val-mean" class="value">—</div>
+          </div>
+          <div class="card">
+            <span class="label">Min</span>
+            <div id="val-min" class="value">—</div>
+          </div>
+          <div class="card">
+            <span class="label">Max</span>
+            <div id="val-max" class="value">—</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="instructions">
+        <h3>Instructions</h3>
+        <li>Click a <strong>column header</strong> to select an assessment.
+        <li>Click a <strong>row header</strong> to select a student.
+        <li>Click a <strong>grade cell</strong> to edit; press <strong>ENTER</strong> to save.
+      </div>
+    </div>
+
+    <div id="table-container">
+      <h2>Gradebook</h2>
+        <div id="gradebook-container">
+        </div>
+    </div>
+
+    <div id="chart-container">
+      <h2>Grade Distribution (A-F)</h2>
+      <p>Chart will be rendered here.</p>
+    </div>
+  </div>
+
+
+</body>
+
+
+</html>

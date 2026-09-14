@@ -52,3 +52,9 @@ Open the high scores page:
 
 - If you see missing script/style errors, check your relative paths from `src/pages/`.
 - If you use features like `fetch()` later, you may need to run a local server (e.g., VS Code Live Server).
+
+## Submission Information
+
+Tomasz Puzio
+100904335
+February 20, 2026

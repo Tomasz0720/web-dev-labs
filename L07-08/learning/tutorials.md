@@ -1,0 +1,25 @@
+# Tutorials
+
+::: tip Tomasz Note:
+I didn't know what to put here, so here's the history of open signs.
+:::
+
+# The Exciting History of Open Signs.
+
+#### The origin of the sign in almost every shop window across the globe. Its history goes back further than you may think.
+
+In ancient Rome and China, literacy wasn’t a universal skill. To communicate with the public, shopkeepers relied on symbols carved into stone, wood, or copper to represent what they sold. A carving of a loaf of bread didn’t just tell passerby what was inside; the sign itself acted as a visual signal. If the sign was displayed out in front of the shop, the shopkeeper was in and open for business. These simple carvings acted as the first “visual handshake” between a shop and its customers.
+
+As literacy became more of a common skill over the centuries, businesses transitioned to text. Signs made out of paper, wood, or metal appeared in windows, with “OPEN” painted on one side and “CLOSED” on the other. The simple act of flipping the sign became the signal for the end of a business day. Some of these signs varied; signs with phrases like “Come in, we’re OPEN” and “Sorry, we’re CLOSED” became common in many shops around the world. These signs never really went away, with many businesses even today opting for these low-tech versions over expensive illuminated signage.
+
+The next major advance happened in 1898, when British scientists William Ramsay and Morris W. Travers invented something that would define the modern aesthetic of the “OPEN” sign: neon. By running an electrical current through a Geissler tube filled with neon gas, they were able to produce a “brilliant red-orange light”. The chemists would also discover krypton and xenon, noting that they too produced a similar glow under the same conditions; krypton emitting a whitish, greenish-yellow, or lavender-white glow, and xenon emitting a “brilliant blue” or lavender-ish colour. It was this discovery that would ultimately revolutionize the advertising world.
+
+Twelve years later, French engineer and inventor Georges Claude would adopt the technology for commercial use. He first demonstrated the neon lamp at the 1910 Paris Motor Show, patenting the technology shortly after. The first commercial usage of the new lighting technology was in 1912, with the words “Palais Coiffeur” illuminated over a French barbershop. While neon lighting was initially a Parisian novelty, its popularity exploded globally. By the 1930s, it had become pivotal in signage and advertising across the world.
+
+It was in the same decade that the iconic red and blue “OPEN” signs began to rise in dominance. Once Claude’s patents on the technology expired, neon signage manufacturers began to grow. The red was the same “brilliant red-orange” produced by neon gas, while the blue was achieved using argon gas and mercury. These colours were chosen primarily for their high visibility during both day and night. While there is no other single confirmed reason for the red and blue combination, theories suggest a mix of the accessibility of the gases required, American patriotism, and a subtle nod to the “OPEN” flags used by earlier businesses, which were often mistaken for the Dutch flag.
+
+However, the “OPEN” sign market saw a tide turn. Traditional neon signs required dangerously high voltages (between 2,000 and 15,000 volts), and there was a newer, cheaper, more efficient technology on the rise. In 1962, the light-emitting diode (LED) was created, and was being mass-produced by 1968. Throughout the 1970s, LEDs were being adopted for commercial purposes, including OPEN signs. Because they are cheaper to produce, brighter, and run on a much lower voltage, they quickly became a no-brainer for small business owners. Furthermore, as research exposed the dangers of lead (which was often found in glass tubing of neon signs), the switch to LED lighting became a matter of safety and savings.
+
+So here we are now. The traditional blue and red “OPEN” sign never disappeared- it evolved. We moved from smaller signs made up of an array of individual LEDs to larger “neon-flex” designs that use a tubular light diffuser to mimic the classic neon tube look. Modern RGB (Red, Green, Blue) LEDs now allow for these signs to be animated, changing colours or flashing rainbow patterns- often partnered with programmable digital boards, allowing businesses to program their hours. Some brands even maintain custom designs to fit their brand identity- for example, the white and green signs found in the window of Subway locations.
+
+The “OPEN” sign is a case of good design. It became a global staple, a rite of passage for new businesses. It remains a universal signal, identifiable across countries, languages, and cultures. While technology behind them has come a long way, from carved stone and high-voltage gas, the message remains: *We are Open for business.*
